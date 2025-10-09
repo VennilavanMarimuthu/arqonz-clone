@@ -1,8 +1,8 @@
 import Header from "@/components/header";
-import CategoryScroll from "@/components/categoryScroll";
-import FilterSidebar from "@/components/filterSidebar";
-import ProductGrid from "@/components/productGrid";
-import RelatedSearches from "@/components/relatedSearches";
+import CategoryScroll from "@/components/categoryScroll.tsx";
+import FilterSidebar from "@/components/filterSidebar.tsx";
+import ProductGrid from "@/components/productGrid.tsx";
+import RelatedSearches from "@/components/relatedSearches.tsx";
 
 const Index = () => {
   return (

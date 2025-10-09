@@ -1,4 +1,4 @@
-import ProductCard from "./ProductCard";
+import ProductCard from "./productCard.tsx";
 import cement from "../images/cement.png";
 import cement2 from "../images/cement2.png";
 import cement3 from "../images/cement3.png";

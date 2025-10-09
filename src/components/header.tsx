@@ -1,7 +1,7 @@
 import { Search, UserRound, Heart, Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import arqonzLogo from "../images/arqonz.png";
+import arqonzLogo from "../images/Arqonz.png";
 
 const Header = () => {
   return (

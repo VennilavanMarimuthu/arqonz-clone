@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/button";
-import { Star } from "lucide-react";
 import ProductCard from "./ProductCard";
 import cement from "../images/cement.png";
 import cement2 from "../images/cement2.png";
